@@ -15,9 +15,13 @@ namespace API.Biblioteca.Data
         { }
 
         // Incluir um Objeto DbSet para cada entidade que você deseja mapear para uma tabela no banco de dados. O DbSet é uma coleção de entidades do tipo especificado, e o Entity Framework Core usará essas propriedades para criar as tabelas correspondentes no banco de dados.
-        public DbSet<Genero> Generos { get; set; }
-        public DbSet<Livro> Livros { get; set; }
-        public DbSet<LivroGenero> LivroGeneros { get; set; }
+        public DbSet<API.Biblioteca.Models.Genero> Generos { get; set; }
+        public DbSet<API.Biblioteca.Models.Livro> Livros { get; set; }
+        public DbSet<API.Biblioteca.Models.LivroGenero> LivroGeneros { get; set; }
+        public DbSet<API.Biblioteca.Models.Cliente> Cliente { get; set; } = default!;
+        public DbSet<API.Biblioteca.Models.Emprestimo> Emprestimo { get; set; } = default!;
+        public DbSet<API.Biblioteca.Models.EmprestimoLivro> EmprestimoLivro { get; set; } = default!;
+        public DbSet<API.Biblioteca.Models.Devolucao> Devolucao { get; set; } = default!;
 
     }
 }
